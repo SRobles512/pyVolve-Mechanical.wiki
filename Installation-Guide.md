@@ -34,4 +34,3 @@ Once reloaded, you'll see the pyVolve Mechanical tools available in the pyRevit 
 For any issues, check out the [Support Page](#) or [open an issue](https://github.com/yourusername/yourrepository/issues) in the repository.
 
 ---
-*Note: You'll want to replace `<repository_url>`, the Support Page link (#), and the "open an issue" link with your actual repository URLs.*​​​​​​​​​​​​​​​​
