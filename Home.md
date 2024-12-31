@@ -24,7 +24,7 @@ This extension is ideal for:
 ---
 
 ## Getting Started  
-Ready to explore? Visit the [Installation Guide](Installation Guide) to set up pyVolve Mechanical and get started with its tools.  
+Ready to explore? Visit the [Installation Guide](https://github.com/SRobles512/pyVolve-Mechanical/wiki/Installation-Guide) to set up pyVolve Mechanical and get started with its tools.  
 
 For a detailed overview of the tools and features, check out the [Features Documentation](#).  
 
