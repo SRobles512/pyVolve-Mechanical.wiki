@@ -33,4 +33,3 @@ For a detailed overview of the tools and features, check out the [Features Docum
 ## Support & Contributions  
 Have questions or suggestions? Feel free to open an issue in the repository or reach out via the [Support Page](https://github.com/SRobles512/pyVolve-Mechanical/wiki/Support).  
 
-We’re excited to have you here and hope pyVolve Mechanical helps take your modeling to the next level!
