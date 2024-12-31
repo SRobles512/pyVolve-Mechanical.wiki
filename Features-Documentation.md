@@ -9,7 +9,7 @@ When placing MEP Fabrication Hangers, Revit attaches the rod to the structure au
 ### How To:
 1. Select the hanger.
 2. Click on the tool button.
-3. Input the desired distance below the structure into the text box, following one of the six formats listed. (INSERT PNG FILE HERE)
+3. Input the desired distance below the structure into the text box, following one of the six formats listed.
 4. Click Enter.
 
 ### Future Developments:
@@ -24,7 +24,7 @@ When modeling piping systems, verifying that the correct insulation specificatio
 
 ### How To:
 **Step 1:** List Insulation Types  
-If this is your first time using this tool, you will need to use the List Insulation Types tool first. This will provide a list of all Insulation Types available in the current project. The numbers next to the Insulation Types will be needed for the next step. (INSERT PNG FILE HERE)
+If this is your first time using this tool, you will need to use the List Insulation Types tool first. This will provide a list of all Insulation Types available in the current project. The numbers next to the Insulation Types will be needed for the next step.
 
 **Step 2:** Set Insulation Specification  
 Next, use the Set Insulation Specification tool to change the insulation specifications to match your desired specification. A pop-up window will appear with four columns:
