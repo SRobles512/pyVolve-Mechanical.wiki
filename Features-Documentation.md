@@ -67,15 +67,49 @@ Finally, use the Place Insulation tool:
 
 **Note:** Due to Revit API limitations, insulation cannot be applied to pipes with connected taps (e.g., Thread-O-Lets).
 
+## Elevation Alignment
+![image](https://github.com/user-attachments/assets/c8d56d41-68b4-4ce7-aafd-bab7c9109545)
+
+
+### Description
+Allows the user to align multiple pipe elevations to one pipe. The user can choose from the following:
+> _Align by BOI_ - Bottom of Insulation: Aligns the bottom of insulation of the selected pipes to the bottom of insulation the reference pipe. If a pipe does not have insulation it will align the bottom of the pipe.
+![image](https://github.com/user-attachments/assets/c2d00701-0a2b-45c3-b929-1be226d5310f)
+
+
+> _Align by BOP_ - Bottom of Pipe: Aligns the bottom of pipe of the selected pipes to the bottom of pipe the reference pipe. If a pipe has insulation it will still align the bottom of the pipe, not the bottom of insulation.
+![image](https://github.com/user-attachments/assets/a04d0b69-6bf4-4ecb-89ec-7e311d8a6d7e)
+
+
+> _Align by TOI_ - Top of Insulation: Aligns the top of insulation of the selected pipes to the top of insulation the reference pipe. If a pipe does not have insulation it will align the top of the pipe.
+![image](https://github.com/user-attachments/assets/3783b220-0bcf-48bd-877c-d4650dd70a7b)
+
+
+> _Align by TOP_ - Top of Pipe: Aligns the top of pipe of the selected pipes to the top of pipe the reference pipe. If a pipe has insulation it will still align the top of the pipe, not the top of insulation.
+![image](https://github.com/user-attachments/assets/e791bb97-da29-47f7-b946-06f2c5d2eac3)
+
+
+> _Align by Center_ - Centerline: Aligns the Centerline of the selected pipes to the Centerline of the reference pipe.
+![image](https://github.com/user-attachments/assets/57fddb65-8b71-4860-816a-657b2a6d7bd5)
+
+
+### How To:
+1. Select the desired alignment method tool.
+
+2. Select ONE reference pipe
+![image](https://github.com/user-attachments/assets/7d5759b6-88e6-435f-af71-2f363763ebeb)
+
+3. Select target pipes and when done click the finish button. 
+![image](https://github.com/user-attachments/assets/cabfd952-52a1-4b5b-b728-dce7486e82da)
+![image](https://github.com/user-attachments/assets/7e2b05f3-a773-4290-850b-923ebea27995)
+
+4. A pop up window will tell you how many pipes were successfully aligned. 
+![image](https://github.com/user-attachments/assets/1241e6e0-1bcd-41bc-8bfd-f476514a7e68)
+
+
 ---
 
 ## Tools in Development
-
-### Alignment Tools
-- Align by Bottom of Insulation
-- Align by Bottom of Pipe
-- Align by Top of Insulation
-- Align by Top of Pipe
 
 ### Offset Tools
 - Place Offset on Same Plane
