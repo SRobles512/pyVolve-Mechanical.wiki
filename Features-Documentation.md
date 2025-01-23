@@ -130,6 +130,11 @@ Allows the user to align multiple pipe elevations to one pipe. The user can choo
 - Toggle Levels
 - Show View Range
 
+### QAQC Tools
+- Check Pipe Connections
+- Check Pipe Lengths
+- Check Hanger hosts
+
 ### Additional Tools
 - Reconnect Element Tool
 
